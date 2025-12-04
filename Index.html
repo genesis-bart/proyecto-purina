@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Purina</title>
+</head>
+
+<!-- Ajustamos el alto del encabezado de 150px a 120px -->
+<frameset rows="120,*,80"> 
+ 
+  <frame name="frmSuperior" src="encabezado.html" noresize scrolling="no" />
+
+  <frameset cols="200,*">
+    <frame name="frmIzquierda" src="menu.html" noresize />
+    <frame name="frmCuerpo" src="introduccion.html" />
+  </frameset>
+
+  <frame name="frmInferior" src="autor.html" noresize scrolling="no" />
+</frameset>
+
+<noframes>
+  <body>
+    <p>Tu navegador no soporta frames. Por favor usa uno más actualizado.</p>
+  </body>
+</noframes>
+</html>
